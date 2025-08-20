@@ -14,16 +14,18 @@ MERN stack app using Node JS, React(Next JS), MongoDB, Express JS
 </br>
 <p>Next, clone this repository/or fork the repository and install dependencies:</p>
 
+```
 git clone <url>
-
-npm install (run npm install for both backend and frontend)
+npm install
+```
+(run npm install for both backend and frontend)
 
 </br>
-<p>Now, start the development environment with the following command:</p>
+<p>Now, start the development environment with the following command in frontend and backend folder:</p>
 
-<p>Go to backend folder in terminal and run => npm run dev </p>
-<p>Go to frontend folder in terminal and run => npm run dev </p>
-
+```
+npm run dev
+```
 
 
 
