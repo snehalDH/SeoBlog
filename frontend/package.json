@@ -15,7 +15,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@sendgrid/mail": "^7.2.5",
+    "@sendgrid/mail": "^8.1.6",
     "@zeit/next-css": "^1.0.1",
     "isomorphic-fetch": "^2.2.1",
     "js-cookie": "^2.2.1",
